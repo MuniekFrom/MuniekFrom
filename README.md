@@ -1,6 +1,6 @@
-# Cześć, jestem Rafał Dobkowski! 👋
+# Cześć, jestem Rafał Dobkowski!
 
-## 👨‍💻 O mnie
+## O mnie
 
 Jestem studentem ostatniego semestru informatyki
 na Wydziale Elektrycznym Politechniki Śląskiej.
@@ -14,7 +14,7 @@ Obecnie realizuję pracę inżynierską dotyczącą
 projektowania i implementacji systemu wypożyczania
 samochodów z wykorzystaniem aplikacji webowej.
 
-## 🛠️ Technologie i narzędzia
+## Technologie i narzędzia
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
@@ -25,7 +25,7 @@ samochodów z wykorzystaniem aplikacji webowej.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-## 📚 Obszary zainteresowań
+## Obszary zainteresowań
 
 - Programowanie backendowe
 - Aplikacje webowe i REST API
@@ -34,14 +34,14 @@ samochodów z wykorzystaniem aplikacji webowej.
 - Automatyzacja procesów
 - Testowanie oprogramowania
 
-## 🎯 Cele zawodowe
+## Cele zawodowe
 
 Chcę rozpocząć karierę w branży IT, zdobywać
 praktyczne doświadczenie zawodowe oraz rozwijać
 swoje umiejętności poprzez realizację rzeczywistych
 projektów informatycznych.
 
-## 📫 Kontakt
+## Kontakt
 
 - Lokalizacja: Gliwice, Polska
 - E-mail: rafal.dobkowski1@gmail.com
